@@ -1,0 +1,4 @@
+export const CORE_SERVEICE        = 'CORE_SERVEICE';
+export const TAXI_SERVEICE        = 'TAXI_SERVEICE';
+export const FOOD_SERVEICE        = 'FOOD_SERVEICE';
+export const INSTALLMENT_SERVEICE = 'INSTALLMENT_SERVEICE';
